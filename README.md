@@ -54,13 +54,15 @@ b.   To verify Kirchhoff’s Current Law (KCL) for the given circuits.
 
 ### A. KVL circuit diagram
 
-<img width="1600" height="1165" alt="image" src="https://github.com/user-attachments/assets/9d9e1215-f95d-4047-9126-255c43371f16" />
+<img width="1280" height="1004" alt="WhatsApp Image 2026-12-05 at 17 42 22 (1)" src="https://github.com/user-attachments/assets/074abb3a-c5aa-4e5c-8199-765152862146" />
+
 
 **Figure 1:** KVL verification circuit
 
 ### B. KCL circuit diagram
 
-<img width="1600" height="1101" alt="image" src="https://github.com/user-attachments/assets/4772ecf0-a937-4251-80a4-c83ab40cd4b9" />
+<img width="1280" height="971" alt="WhatsApp Image 2026-12-05 at 17 42 41 (1)" src="https://github.com/user-attachments/assets/b83b196f-f143-467b-80c8-6cbb0acae6fa" />
+
 
 **Figure 2:** KCL verification circuit
 
@@ -104,8 +106,9 @@ According to KVL, **Vs = VR1 + VR2 + VR3**.
 
 Substitute the observed values and verify that the algebraic sum of the voltage drops is approximately equal to the supply voltage.
 
-<img width="1600" height="965" alt="image" src="https://github.com/user-attachments/assets/5a0ae4ac-e7b4-4e06-b837-a9bd61bc3dd2" />
-<img width="1600" height="711" alt="image" src="https://github.com/user-attachments/assets/3b9ae890-c97a-4309-976d-4ad73634360e" />
+<img width="1280" height="720" alt="WhatsApp Image 2026-12-05 at 17 41 40" src="https://github.com/user-attachments/assets/530ce735-c224-42b9-91c6-b53e484fdc17" />
+<img width="1280" height="720" alt="WhatsApp Image 2026-12-05 at 17 41 55" src="https://github.com/user-attachments/assets/43162423-7b43-4282-8728-e7c466d12ba5" />
+
 
 **Figure 5:** KVL calculation
 
@@ -115,8 +118,9 @@ According to KCL, **It = I1 + I2 + I3**.
 
 Substitute the observed values and verify that the total current entering the node is approximately equal to the sum of the branch currents.
 
-<img width="1600" height="1361" alt="image" src="https://github.com/user-attachments/assets/9fba5829-371c-4380-b4a5-96de54699bd3" />
-<img width="1600" height="1275" alt="image" src="https://github.com/user-attachments/assets/45d00e1e-b39c-4bd6-8110-f65c3498546d" />
+<img width="1280" height="1004" alt="WhatsApp Image 2026-12-05 at 17 42 22" src="https://github.com/user-attachments/assets/dbf4fa92-902d-4700-8bfa-ceae53a2eacb" />
+<img width="1280" height="971" alt="WhatsApp Image 2026-12-05 at 17 42 41" src="https://github.com/user-attachments/assets/2fae8d01-c031-4765-b3f3-aba91306a0c6" />
+
 
 **Figure 6:** KCL calculation
 
