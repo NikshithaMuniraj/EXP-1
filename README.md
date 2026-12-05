@@ -61,7 +61,7 @@ b.   To verify Kirchhoff’s Current Law (KCL) for the given circuits.
 
 ### B. KCL circuit diagram
 
-<img width="1280" height="971" alt="WhatsApp Image 2026-12-05 at 17 42 41 (1)" src="https://github.com/user-attachments/assets/b83b196f-f143-467b-80c8-6cbb0acae6fa" />
+<img width="1263" height="675" alt="{30074ABC-36CF-4DCA-9922-E2028BFA01F4}" src="https://github.com/user-attachments/assets/2d609925-6fa5-4cf3-92d4-795543058f89" />
 
 
 **Figure 2:** KCL verification circuit
